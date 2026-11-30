@@ -7,7 +7,6 @@ export const sitemap: NavLink[] = [
   { label: "FAQ", href: "/faq" },
   { label: "Philosophy", href: "/philosophy" },
   { label: "Coffee", href: "/coffee" },
-  { label: "Collection", href: "/catalog" },
   { label: "Reach out", href: "/contact" },
 ];
 
