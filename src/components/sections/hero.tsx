@@ -30,7 +30,7 @@ const figmaObjects: HeroObject[] = [
     model: MODELS.mask,
     swapWith: MODELS.stool,
     // 10% smaller than its Figma box (2026-11-20), wherever it sits after a swap.
-    size: 0.9,
+    size: 1.0,
     pose: [0.1, 0.35, -0.18],
     drift: 120,
     desktop: { poster: { x: 163.7, y: 106.68, w: 183.53, h: 223.13 }, fit: { x: 206.6, y: 143.1, w: 106.7, h: 150.3 } },
